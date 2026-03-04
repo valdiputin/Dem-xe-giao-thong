@@ -1,0 +1,13 @@
+names:
+- bus
+- car
+- motorcycle
+nc: 3
+roboflow:
+  license: Private
+  project: traffic_kaggle-u7fyo
+  url: https://app.roboflow.com/thinhne-tbbus/traffic_kaggle-u7fyo/1
+  version: 1
+  workspace: thinhne-tbbus
+train: train/images
+val: train/images
